@@ -1,0 +1,18 @@
+FROM node:24-alpine
+
+WORKDIR /app
+
+# Copy package files
+COPY package.json ./
+
+# Install dependencies
+RUN npm install
+
+# Copy source files (will be overwritten by volume mounts)
+COPY . .
+
+EXPOSE 5173
+
+# Run Vite dev server with host binding for container access
+CMD ["npm", "run", "dev", "--", "--host", "0.0.0.0"]
+
