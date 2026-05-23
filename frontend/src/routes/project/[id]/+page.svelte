@@ -9,7 +9,7 @@
 	import GroupList from '$lib/components/GroupList.svelte';
 	import TrackList from '$lib/components/TrackList.svelte';
 	import JobStatus from '$lib/components/JobStatus.svelte';
-	import { AlertTriangle, Music, Download, RefreshCw, CheckCircle } from 'lucide-svelte';
+	import { AlertTriangle, Music, Download, RefreshCw, CheckCircle } from '@lucide/svelte';
 	
 	let projectId = $derived(parseInt($page.params.id));
 	let uploading = $state(false);

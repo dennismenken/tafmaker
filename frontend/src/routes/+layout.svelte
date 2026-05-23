@@ -1,6 +1,6 @@
 <script lang="ts">
 	import '../app.css';
-	import { Music } from 'lucide-svelte';
+	import { Music } from '@lucide/svelte';
 	
 	let { children } = $props();
 </script>

@@ -3,7 +3,7 @@
 	import { projectStore } from '$lib/stores';
 	import ProjectCard from '$lib/components/ProjectCard.svelte';
 	import CreateProjectModal from '$lib/components/CreateProjectModal.svelte';
-	import { AlertTriangle, PackageOpen } from 'lucide-svelte';
+	import { AlertTriangle, PackageOpen } from '@lucide/svelte';
 	
 	let showCreateModal = $state(false);
 	

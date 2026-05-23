@@ -2,7 +2,7 @@
 	import type { Track } from '$lib/api';
 	import { api } from '$lib/api';
 	import { projectStore } from '$lib/stores';
-	import { Package, Trash2 } from 'lucide-svelte';
+	import { Package, Trash2 } from '@lucide/svelte';
 	
 	let { projectId, tracks }: { projectId: number; tracks: Track[] } = $props();
 	

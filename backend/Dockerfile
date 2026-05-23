@@ -1,4 +1,4 @@
-FROM python:3.13-slim-bookworm
+FROM python:3.13-slim-trixie
 
 # Install system dependencies
 RUN apt-get update && apt-get install -y \
@@ -12,7 +12,7 @@ WORKDIR /app
 COPY requirements.txt .
 
 # Install static ffmpeg
-COPY --from=mwader/static-ffmpeg:8.0.1 /ffmpeg /usr/bin/
+COPY --from=mwader/static-ffmpeg:8.1.1 /ffmpeg /usr/bin/
 
 # Create virtual environment and install dependencies
 RUN python3 -m venv /venv

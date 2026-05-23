@@ -2,7 +2,7 @@
 	import type { TrackGroup } from '$lib/api';
 	import { api } from '$lib/api';
 	import { projectStore } from '$lib/stores';
-	import { Pencil, Trash2, Download, X, GripVertical, ChevronRight } from 'lucide-svelte';
+	import { Pencil, Trash2, Download, X, GripVertical, ChevronRight } from '@lucide/svelte';
 	
 	let { group, projectId }: { group: TrackGroup; projectId: number } = $props();
 	

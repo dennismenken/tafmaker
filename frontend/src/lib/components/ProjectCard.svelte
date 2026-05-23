@@ -1,7 +1,7 @@
 <script lang="ts">
 	import type { Project } from '$lib/api';
 	import { projectStore } from '$lib/stores';
-	import { FolderOpen, Trash2 } from 'lucide-svelte';
+	import { FolderOpen, Trash2 } from '@lucide/svelte';
 	
 	let { project }: { project: Project } = $props();
 	

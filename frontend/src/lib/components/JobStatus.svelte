@@ -2,7 +2,7 @@
 	import type { Job } from '$lib/api';
 	import { api } from '$lib/api';
 	import { jobStore } from '$lib/stores';
-	import { Clock, Loader2, CheckCircle, XCircle, Download } from 'lucide-svelte';
+	import { Clock, Loader2, CheckCircle, XCircle, Download } from '@lucide/svelte';
 	
 	let { job }: { job: Job } = $props();
 	
